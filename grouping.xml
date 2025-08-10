@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" thread-count="5" parallel="false">
+<groups>
+	<run>
+		<include name="Smoke"></include>	
+	</run>
+</groups>
+	<listeners>
+	<listener class-name="utilities.ExtentReportManager"/>
+	</listeners>
+  <test name="Test">
+  <parameter name="os" value="Windows"/>
+  <parameter name="browser" value="Edge"/>
+    <classes>
+    <class name="TestCases.SCRMCORSEC_T2308_EnablingexportofTargetendpointcredentialsandverifytheUpdateIncludeTargetEndpointCredentialsFlagauditevent"/>
+     <!-- <class name="TestCases.SCRMCORSEC_T2244_AddingALanguageandverifytheCreateLanguageauditevent"/>
+       <class name="TestCases.SCRMCORSEC_T2245_DeletingALanguageAndVerifyTheDeleteLanguageAuditEvent"/>
+   
+      <class name="TestCases.SCRMCORESEC_T2309DisablingexportofTargetendpointcredentialsandverifytheUpdateIncludeTargetEndpointCredentialsFlagauditevent"/>-->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
